@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kavi Barathi — B.E. Computer Science student and aspiring full-stack developer portfolio.">
+    <title>Kavi Barathi | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+
+<body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="logo">KAVI<span class="logo-dot">.</span></a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="hero-badge">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Available for internships &amp; collaborations
+                    </div>
+
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Kavi Barathi</span>
+                    </h1>
+
+                    <p class="hero-role">
+                        &gt; <span id="typedRole">Computer Science Student</span><span class="cursor" aria-hidden="true"></span>
+                    </p>
+
+                    <p class="hero-description">
+                        I am a passionate B.E. Computer Science student building clean, responsive web applications
+                        and strengthening my foundation in TypeScript, JavaScript, Java, and C programming.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                    </div>
+                </div>
+
+                <aside class="code-card" aria-label="Developer profile snippet">
+                    <div class="code-card-header">
+                        <div class="window-dots" aria-hidden="true">
+                            <span class="dot-red"></span>
+                            <span class="dot-yellow"></span>
+                            <span class="dot-green"></span>
+                        </div>
+                        <span class="code-filename">profile.ts</span>
+                    </div>
+                    <pre class="code-card-body"><code><span class="tok-kw">interface</span> <span class="tok-type">Developer</span> {
+  <span class="tok-prop">name</span>: <span class="tok-type">string</span>;
+  <span class="tok-prop">degree</span>: <span class="tok-type">string</span>;
+  <span class="tok-prop">location</span>: <span class="tok-type">string</span>;
+  <span class="tok-prop">languages</span>: <span class="tok-type">string</span>[];
+}
+
+<span class="tok-kw">const</span> kavi: <span class="tok-type">Developer</span> = {
+  <span class="tok-prop">name</span>: <span class="tok-str">"Kavi Barathi"</span>,
+  <span class="tok-prop">degree</span>: <span class="tok-str">"B.E. Computer Science"</span>,
+  <span class="tok-prop">location</span>: <span class="tok-str">"Coimbatore, TN"</span>,
+  <span class="tok-prop">languages</span>: [<span class="tok-str">"TypeScript"</span>, <span class="tok-str">"JS"</span>, <span class="tok-str">"Java"</span>, <span class="tok-str">"C"</span>]
+};</code></pre>
+                </aside>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-eyebrow">01 / About</p>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <p>
+                            I am a B.E. Computer Science student with a strong interest in software engineering,
+                            modern web development, and problem-solving.
+                        </p>
+                        <p>
+                            I enjoy turning ideas into interactive, accessible interfaces using semantic HTML,
+                            modern CSS, and strongly typed TypeScript—while building core algorithmic thinking
+                            through C and Java.
+                        </p>
+                    </div>
+
+                    <div class="stats-grid reveal">
+                        <div class="stat-card">
+                            <div class="stat-value">6+</div>
+                            <div class="stat-label">Core Technologies</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">B.E.</div>
+                            <div class="stat-label">Computer Science</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">100%</div>
+                            <div class="stat-label">Responsive Design</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">2026</div>
+                            <div class="stat-label">Continuous Learning</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-eyebrow">02 / Toolkit</p>
+                    <h2 class="section-title">Skills &amp; Languages</h2>
+                    <p class="section-subtitle">Filter by category to explore my technical stack.</p>
+                </div>
+
+                <div class="filter-bar reveal" id="skillFilters" role="tablist" aria-label="Skill categories">
+                    <button class="filter-btn active" data-filter="all" type="button">All</button>
+                    <button class="filter-btn" data-filter="frontend" type="button">Frontend</button>
+                    <button class="filter-btn" data-filter="languages" type="button">Languages</button>
+                    <button class="filter-btn" data-filter="tools" type="button">Tools</button>
+                </div>
+
+                <div class="skills-grid" id="skillsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-eyebrow">03 / Work</p>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Click any project to inspect its architecture and tech stack.</p>
+                </div>
+
+                <div class="filter-bar reveal" id="projectFilters" role="tablist" aria-label="Project categories">
+                    <button class="filter-btn active" data-filter="all" type="button">All</button>
+                    <button class="filter-btn" data-filter="web" type="button">Web</button>
+                    <button class="filter-btn" data-filter="programming" type="button">Programming</button>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-eyebrow">04 / Contact</p>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p class="section-subtitle">Have a project idea or opportunity? Send a message directly.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-card reveal">
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">kavibarathi1905@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Coimbatore, Tamil Nadu, India</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Focus</span>
+                            <span class="contact-value">Web Development &amp; Computer Science</span>
+                        </div>
+                        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.5rem;">
+                            <a href="mailto:kavibarathi1905@gmail.com" class="btn btn-primary">Send Email</a>
+                            <button type="button" class="btn btn-outline" id="copyEmailBtn">Copy Email</button>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" name="name" placeholder="Jane Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Your Email</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="jane@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">&times;</button>
+            <p class="project-category" id="modalCategory"></p>
+            <h3 class="project-title" id="modalTitle"></h3>
+            <p class="project-desc" id="modalDescription"></p>
+            <div class="project-tech" id="modalTech"></div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="currentYear">2026</span> Kavi Barathi. Built with HTML5, CSS3 &amp; TypeScript.</p>
+        </div>
+    </footer>
+
+    <script src="./dist/app.js"></script>
+</body>
+
+</html>

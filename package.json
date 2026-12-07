@@ -1,0 +1,17 @@
+{
+  "name": "kavi-portfolio",
+  "version": "1.0.0",
+  "description": "Kavi Barathi Portfolio built with HTML5, CSS3, TypeScript, and JSON",
+  "scripts": {
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --outfile=dist/app.js --target=es2020",
+    "watch": "esbuild src/main.ts --bundle --outfile=dist/app.js --target=es2020 --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}
